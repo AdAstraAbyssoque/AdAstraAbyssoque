@@ -1,3 +1,11 @@
-# Hi, I’m Bowen  
-A third-year undergraduate student at **The Hong Kong University of Science and Technology (Guangzhou)** (HKUST(GZ)), majoring in Data Science and Analytics.  
+# Hi, I’m Bowen
 
+I’m a Data Science and Analytics undergraduate at HKUST (Guangzhou). I work on coding agents, application-level program optimization, and verifiable reasoning.
+
+## Selected research
+
+- **[Accelerate Bench](https://acceleratebench.com/)** · 32 CPU optimization tasks that test whether coding agents can speed up complete applications while preserving correctness. [Paper](https://arxiv.org/abs/2611.20882) · [Code](https://github.com/AdAstraAbyssoque/accelerate-bench) · [Dataset](https://huggingface.co/datasets/AdAstraAbyssoque/accelerate-bench)
+- **[CocoonBench](https://arxiv.org/abs/2611.30727)** · A benchmark for search agents that need to find and combine evidence across languages.
+- **[SSLogic](https://proceedings.mlr.press/v306/liu26ew.html)** (ICML 2026) · Agentic synthesis of executable logic task families for training with verifiable rewards. [Code](https://github.com/AdAstraAbyssoque/Scaling-the-Scaling-Logic)
+
+[Academic homepage](https://adastraabyssoque.github.io/) · [Hugging Face](https://huggingface.co/AdAstraAbyssoque)
